@@ -1,0 +1,257 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tambah / Edit Proyek Mahasiswa — Admin IICN</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#BE185D',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#9D174D',
+        'primary-soft': '#FCE7F3',
+        'on-primary-soft': '#9D174D',
+        'navy': '#4A1D34',
+        'on-navy': '#FFFFFF',
+        'navy-muted': '#612745',
+        'on-navy-muted': '#FFF7FA',
+        'cyan': '#F9A8D4',
+        'on-cyan': '#4A1D34',
+        'cyan-soft': '#FCE7F3',
+        'on-cyan-soft': '#9D174D',
+        'surface': '#FFFFFF',
+        'on-surface': '#4A1D34',
+        'surface-slate': '#FFF7FA',
+        'on-surface-slate': '#4A1D34',
+        'surface-muted': '#FCE7F3',
+        'on-surface-muted': '#6B3852',
+        'border-subtle': '#F5DCE6',
+        'border-strong': '#E8BFD0',
+        'text-secondary': '#6B3852',
+        'text-muted': '#7D4460',
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'success-soft': '#ECFDF5',
+        'on-success-soft': '#065F46',
+        'warning': '#D97706',
+        'on-warning': '#2A2A2A',
+        'warning-soft': '#FFFBEB',
+        'on-warning-soft': '#92400E',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-soft': '#FEF2F2',
+        'on-error-soft': '#991B1B',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-mobile': '40px',
+        'page-margin': '24px',
+        'page-margin-mobile': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.3px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface-slate text-on-surface font-body min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Shared Admin Sidebar -->
+  <aside class="w-64 shrink-0 bg-navy text-on-navy min-h-[1024px] hidden md:flex flex-col border-r border-navy-muted" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div class="h-16 px-gutter-lg flex items-center border-b border-navy-muted">
+      <a href="../admin-dashboard/AdminDashboard.html" class="flex items-center gap-gutter-sm">
+        <span class="w-8 h-8 rounded bg-primary flex items-center justify-center text-on-primary">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2L3 7V17L12 22L21 17V7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+          </svg>
+        </span>
+        <span class="font-headline text-title-md text-on-navy" data-design-text-token="title-md">IICN Admin</span>
+      </a>
+    </div>
+
+    <nav aria-label="Menu Admin" class="flex-1 p-gutter-md flex flex-col gap-1">
+      <a href="../admin-dashboard/AdminDashboard.html" class="flex items-center gap-gutter-sm rounded px-3 py-2.5 text-border-strong hover:bg-navy-muted hover:text-on-navy font-label text-label-md" data-design-text-token="label-md">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+        <span>Dashboard</span>
+      </a>
+      <a href="../admin-form-proyek/AdminFormProyek.html" class="flex items-center gap-gutter-sm rounded px-3 py-2.5 bg-primary text-on-primary font-label text-label-md" data-design-text-token="label-md">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">folder_managed</span>
+        <span>Proyek Mahasiswa</span>
+      </a>
+      <a href="../admin-dashboard/AdminDashboard.html" class="flex items-center gap-gutter-sm rounded px-3 py-2.5 text-border-strong hover:bg-navy-muted hover:text-on-navy font-label text-label-md" data-design-text-token="label-md">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">newspaper</span>
+        <span>Berita</span>
+      </a>
+      <a href="../admin-dashboard/AdminDashboard.html" class="flex items-center gap-gutter-sm rounded px-3 py-2.5 text-border-strong hover:bg-navy-muted hover:text-on-navy font-label text-label-md" data-design-text-token="label-md">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">campaign</span>
+        <span>Pengumuman</span>
+      </a>
+    </nav>
+  </aside>
+
+  <div class="flex-1 min-w-0 flex flex-col">
+    <header class="h-16 bg-surface border-b border-border-subtle px-gutter-lg flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../admin-dashboard/AdminDashboard.html" class="inline-flex items-center justify-center w-9 h-9 rounded border border-border-subtle bg-surface text-text-secondary hover:bg-surface-slate" aria-label="Kembali ke Dashboard">
+          <span class="material-symbols-outlined text-title-md">arrow_back</span>
+        </a>
+        <h1 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Tambah / Edit Proyek Mahasiswa</h1>
+      </div>
+      <span class="rounded-full bg-cyan-soft px-3 py-1 font-label text-label-md text-on-cyan-soft" data-design-text-token="label-md">Editor</span>
+    </header>
+
+    <main class="flex-1 p-gutter-lg">
+      <form action="../admin-dashboard/AdminDashboard.html" class="max-w-4xl rounded-md border border-border-subtle bg-surface p-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <label class="md:col-span-2 flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Judul Proyek</span>
+            <input type="text" value="Sistem Deteksi Banjir &amp; Peringatan Dini IoT" class="w-full rounded border border-border-subtle bg-surface px-3 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Nama Mahasiswa</span>
+            <input type="text" value="Raka Pratama" class="w-full rounded border border-border-subtle bg-surface px-3 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">NIM</span>
+            <input type="text" value="2310401042" class="w-full rounded border border-border-subtle bg-surface px-3 py-2.5 font-mono text-mono-sm text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Program Studi</span>
+            <select class="w-full rounded border border-border-subtle bg-surface px-3 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+              <option>S1 Informatika</option>
+              <option selected>S1 Sistem Informasi Kota Cerdas</option>
+              <option>S1 Sains Data</option>
+            </select>
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Tahun</span>
+            <input type="number" value="2026" class="w-full rounded border border-border-subtle bg-surface px-3 py-2.5 font-mono text-mono-sm text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+          </label>
+        </div>
+
+        <!-- Multi-Select Tag Chips -->
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Tag Teknologi (Multi-pilih)</span>
+          <div class="rounded border border-border-subtle bg-surface-slate p-3 flex flex-wrap items-center gap-gutter-sm">
+            <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-1.5 rounded-full bg-primary-soft px-3 py-1 text-on-primary-soft">
+              <span class="font-label text-label-md" data-design-text-token="label-md">IoT</span>
+              <button type="button" aria-label="Hapus tag IoT" class="inline-flex items-center hover:text-primary"><span class="material-symbols-outlined text-body-md">close</span></button>
+            </span>
+            <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-1.5 rounded-full bg-primary-soft px-3 py-1 text-on-primary-soft">
+              <span class="font-label text-label-md" data-design-text-token="label-md">Laravel</span>
+              <button type="button" aria-label="Hapus tag Laravel" class="inline-flex items-center hover:text-primary"><span class="material-symbols-outlined text-body-md">close</span></button>
+            </span>
+            <span data-component-id="chip-input" data-component-type="chip" data-component-variant="input" class="inline-flex items-center gap-1.5 rounded-full bg-primary-soft px-3 py-1 text-on-primary-soft">
+              <span class="font-label text-label-md" data-design-text-token="label-md">Tailwind</span>
+              <button type="button" aria-label="Hapus tag Tailwind" class="inline-flex items-center hover:text-primary"><span class="material-symbols-outlined text-body-md">close</span></button>
+            </span>
+            <button type="button" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-1 rounded-full border border-border-subtle bg-surface px-3 py-1 text-text-secondary hover:border-primary hover:text-primary">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">add</span>
+              <span class="font-label text-label-md" data-design-text-token="label-md">Tambah Tag</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Image Upload Dropzone -->
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Gambar Pratinjau Proyek</span>
+          <div class="rounded-md border-2 border-dashed border-border-strong bg-surface-slate p-gutter-xl flex flex-col items-center justify-center text-center gap-gutter-sm">
+            <span class="w-12 h-12 rounded-full bg-primary-soft text-on-primary-soft flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">cloud_upload</span>
+            </span>
+            <p class="font-body text-body-md text-on-surface font-semibold" data-design-text-token="body-md">Seret &amp; lepas gambar pratinjau di sini</p>
+            <p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Format PNG atau JPG, rasio 16:9, maksimal 2 MB</p>
+            <button type="button" class="mt-1 rounded border border-border-subtle bg-surface px-4 py-1.5 font-label text-label-md text-on-surface hover:border-primary hover:text-primary">Pilih Berkas</button>
+          </div>
+        </div>
+
+        <label class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Deskripsi Lengkap</span>
+          <textarea rows="4" class="w-full rounded border border-border-subtle bg-surface px-3 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">Proyek tugas akhir ini merancang jaringan sensor ketinggian air sungai secara real-time menggunakan mikrokontroler ESP32 dan dasbor Laravel.</textarea>
+        </label>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Tautan Demo</span>
+            <input type="url" value="https://banjir-iot.iicn.ac.id" class="w-full rounded border border-border-subtle bg-surface px-3 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+          </label>
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Repositori GitHub</span>
+            <input type="url" value="https://github.com/iicn-labs/banjir-iot" class="w-full rounded border border-border-subtle bg-surface px-3 py-2.5 font-body text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+          </label>
+        </div>
+
+        <div class="pt-gutter-md border-t border-border-subtle flex items-center justify-end gap-gutter-sm">
+          <a href="../admin-dashboard/AdminDashboard.html" class="rounded border border-border-subtle bg-surface px-gutter-lg py-2.5 font-label text-label-lg text-text-secondary hover:bg-surface-slate">Batal</a>
+          <button type="submit" class="rounded bg-primary px-gutter-lg py-2.5 font-label text-label-lg text-on-primary hover:bg-primary-hover">Simpan Proyek</button>
+        </div>
+      </form>
+    </main>
+  </div>
+
+
+</body></html>

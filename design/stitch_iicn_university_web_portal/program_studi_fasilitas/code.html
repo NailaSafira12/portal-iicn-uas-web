@@ -1,0 +1,265 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Program Studi &amp; Fasilitas — IICN</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#BE185D',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#9D174D',
+        'primary-soft': '#FCE7F3',
+        'on-primary-soft': '#9D174D',
+        'navy': '#4A1D34',
+        'on-navy': '#FFFFFF',
+        'navy-muted': '#612745',
+        'on-navy-muted': '#FFF7FA',
+        'cyan': '#F9A8D4',
+        'on-cyan': '#4A1D34',
+        'cyan-soft': '#FCE7F3',
+        'on-cyan-soft': '#9D174D',
+        'surface': '#FFFFFF',
+        'on-surface': '#4A1D34',
+        'surface-slate': '#FFF7FA',
+        'on-surface-slate': '#4A1D34',
+        'surface-muted': '#FCE7F3',
+        'on-surface-muted': '#6B3852',
+        'border-subtle': '#F5DCE6',
+        'border-strong': '#E8BFD0',
+        'text-secondary': '#6B3852',
+        'text-muted': '#7D4460',
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'success-soft': '#ECFDF5',
+        'on-success-soft': '#065F46',
+        'warning': '#D97706',
+        'on-warning': '#2A2A2A',
+        'warning-soft': '#FFFBEB',
+        'on-warning-soft': '#92400E',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-soft': '#FEF2F2',
+        'on-error-soft': '#991B1B',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-mobile': '40px',
+        'page-margin': '24px',
+        'page-margin-mobile': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.3px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface-slate text-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Shared Public Header -->
+  <header class="sticky top-0 z-30 border-b border-border-subtle bg-surface">
+    <div class="max-w-7xl mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+      <a href="../beranda-desktop/BerandaDesktop.html" class="flex items-center gap-gutter-sm shrink-0">
+        <span class="w-9 h-9 rounded bg-navy flex items-center justify-center text-on-navy">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2L3 7V17L12 22L21 17V7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+            <path d="M12 8V16M8 10L12 8L16 10" stroke="#F9A8D4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </span>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-on-surface leading-none" data-design-text-token="title-md">IICN</span>
+          <span class="font-label text-label-sm text-text-muted leading-none mt-1" data-design-text-token="label-sm">Nusantara Tech Institute</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="../beranda-desktop/BerandaDesktop.html" class="font-label text-label-lg text-text-secondary hover:text-on-surface" data-design-text-token="label-lg">Beranda</a>
+        <a href="../beranda-desktop/BerandaDesktop.html#visi-misi" class="font-label text-label-lg text-text-secondary hover:text-on-surface" data-design-text-token="label-lg">Profil</a>
+        <a href="../program-studi-fasilitas/ProgramStudiFasilitas.html" class="font-label text-label-lg text-primary" data-design-text-token="label-lg">Program Studi</a>
+        <a href="../portofolio-proyek/PortofolioProyek.html" class="font-label text-label-lg text-text-secondary hover:text-on-surface" data-design-text-token="label-lg">Portofolio Proyek</a>
+        <a href="../berita-pengumuman/BeritaPengumuman.html" class="font-label text-label-lg text-text-secondary hover:text-on-surface" data-design-text-token="label-lg">Berita</a>
+        <a href="../berita-pengumuman/BeritaPengumuman.html#pengumuman" class="font-label text-label-lg text-text-secondary hover:text-on-surface" data-design-text-token="label-lg">Pengumuman</a>
+        <a href="../program-studi-fasilitas/ProgramStudiFasilitas.html#fasilitas" class="font-label text-label-lg text-text-secondary hover:text-on-surface" data-design-text-token="label-lg">Fasilitas</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <a href="../login-admin/LoginAdmin.html" class="inline-flex items-center justify-center gap-gutter-xs rounded border border-border-subtle bg-surface px-4 py-2 text-on-surface hover:bg-surface-slate">
+          <span class="material-symbols-outlined text-title-md text-text-secondary" aria-hidden="true">admin_panel_settings</span>
+          <span class="font-label text-label-md" data-design-text-token="label-md">Login Admin</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <section class="bg-surface border-b border-border-subtle py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-page-margin">
+        <h1 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Program Studi &amp; Fasilitas Kampus</h1>
+        <p class="font-body text-body-md text-text-secondary mt-1 max-w-prose" data-design-text-token="body-md">
+          Kurikulum berbasis kompetensi industri yang didukung laboratorium riset komputasi modern.
+        </p>
+      </div>
+    </section>
+
+    <!-- Program Studi -->
+    <section class="py-gutter-xl">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-lg">
+        <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Daftar Program Studi</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="rounded-md border border-border-subtle bg-surface p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-text-muted tabular-nums" data-design-text-token="mono-sm">KODE: 55201</span>
+                <span class="rounded-full bg-cyan-soft px-3 py-1 font-label text-label-md text-on-cyan-soft" data-design-text-token="label-md">Akreditasi Unggul</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">S1 Informatika</h3>
+              <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">
+                Membekali mahasiswa dengan keahlian rekayasa perangkat lunak, arsitektur cloud, keamanan siber, dan pengembangan AI.
+              </p>
+              <div class="pt-gutter-xs flex flex-col gap-gutter-xs font-body text-body-sm text-text-muted">
+                <span>• Gelar Lulusan: Sarjana Komputer (S.Kom.)</span>
+                <span class="tabular-nums">• Beban Studi: 144 SKS (8 Semester)</span>
+              </div>
+            </div>
+            <a href="../portofolio-proyek/PortofolioProyek.html" class="font-label text-label-md text-primary hover:text-primary-hover pt-gutter-sm border-t border-border-subtle" data-design-text-token="label-md">Lihat Karya Mahasiswa →</a>
+          </article>
+
+          <article class="rounded-md border border-border-subtle bg-surface p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-text-muted tabular-nums" data-design-text-token="mono-sm">KODE: 57201</span>
+                <span class="rounded-full bg-cyan-soft px-3 py-1 font-label text-label-md text-on-cyan-soft" data-design-text-token="label-md">Akreditasi Unggul</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">S1 Sistem Informasi Kota Cerdas</h3>
+              <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">
+                Fokus pada integrasi IoT, geospasial, tata kelola sistem pemerintahan digital, dan manajemen layanan publik cerdas.
+              </p>
+              <div class="pt-gutter-xs flex flex-col gap-gutter-xs font-body text-body-sm text-text-muted">
+                <span>• Gelar Lulusan: Sarjana Sistem Informasi (S.SI.)</span>
+                <span class="tabular-nums">• Beban Studi: 144 SKS (8 Semester)</span>
+              </div>
+            </div>
+            <a href="../portofolio-proyek/PortofolioProyek.html" class="font-label text-label-md text-primary hover:text-primary-hover pt-gutter-sm border-t border-border-subtle" data-design-text-token="label-md">Lihat Karya Mahasiswa →</a>
+          </article>
+
+          <article class="rounded-md border border-border-subtle bg-surface p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="font-mono text-mono-sm text-text-muted tabular-nums" data-design-text-token="mono-sm">KODE: 49202</span>
+                <span class="rounded-full bg-primary-soft px-3 py-1 font-label text-label-md text-on-primary-soft" data-design-text-token="label-md">Baik Sekali</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">S1 Sains Data</h3>
+              <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">
+                Mempelajari statistika komputasional, machine learning, pemrosesan big data, dan analitik prediktif bisnis maupun publik.
+              </p>
+              <div class="pt-gutter-xs flex flex-col gap-gutter-xs font-body text-body-sm text-text-muted">
+                <span>• Gelar Lulusan: Sarjana Sains Data (S.Si.D.)</span>
+                <span class="tabular-nums">• Beban Studi: 144 SKS (8 Semester)</span>
+              </div>
+            </div>
+            <a href="../portofolio-proyek/PortofolioProyek.html" class="font-label text-label-md text-primary hover:text-primary-hover pt-gutter-sm border-t border-border-subtle" data-design-text-token="label-md">Lihat Karya Mahasiswa →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fasilitas Kampus -->
+    <section id="fasilitas" class="py-gutter-xl bg-surface border-t border-border-subtle">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-lg">
+        <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Fasilitas Laboratorium &amp; Ruang Kolaborasi</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="rounded-md border border-border-subtle bg-surface-slate overflow-hidden flex flex-col h-full">
+            <img src="images/image_1.png" alt="Lab AI dan Data" class="w-full aspect-video object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Lab AI &amp; Data</h3>
+              <p class="font-body text-body-sm text-text-secondary" data-design-text-token="body-sm">Kapasitas 36 workstation GPU, klaster komputasi paralel, dan akses dataset riset nasional.</p>
+            </div>
+          </article>
+          <article class="rounded-md border border-border-subtle bg-surface-slate overflow-hidden flex flex-col h-full">
+            <img src="images/image_2.png" alt="Lab Jaringan dan Cloud" class="w-full aspect-video object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Lab Jaringan &amp; Cloud</h3>
+              <p class="font-body text-body-sm text-text-secondary" data-design-text-token="body-sm">Perangkat router enterprise, sandbox Kubernetes, dan modul uji penetrasi keamanan siber.</p>
+            </div>
+          </article>
+          <article class="rounded-md border border-border-subtle bg-surface-slate overflow-hidden flex flex-col h-full">
+            <img src="images/image_3.png" alt="Co-Working Space" class="w-full aspect-video object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Co-Working Space</h3>
+              <p class="font-body text-body-sm text-text-secondary" data-design-text-token="body-sm">Buka hingga pukul 21.00 WIB dengan ruang diskusi tim, proyektor nirkabel, dan akses Wi-Fi 6.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-navy text-on-navy py-section">
+    <div class="max-w-7xl mx-auto px-page-margin flex flex-wrap items-center justify-between gap-gutter-md font-body text-body-sm text-border-strong">
+      <span>© 2026 Institut Informatika Cerdas Nusantara (IICN). Jl. Teknologi Raya No. 88, Bandung.</span>
+      <span>info@iicn.ac.id • (022) 8890-4100</span>
+    </div>
+  </footer>
+
+
+</body></html>

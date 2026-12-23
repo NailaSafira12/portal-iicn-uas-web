@@ -1,0 +1,626 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda — Institut Informatika Cerdas Nusantara (IICN)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#BE185D',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#9D174D',
+        'primary-soft': '#FCE7F3',
+        'on-primary-soft': '#9D174D',
+        'navy': '#4A1D34',
+        'on-navy': '#FFFFFF',
+        'navy-muted': '#612745',
+        'on-navy-muted': '#FFF7FA',
+        'cyan': '#F9A8D4',
+        'on-cyan': '#4A1D34',
+        'cyan-soft': '#FCE7F3',
+        'on-cyan-soft': '#9D174D',
+        'surface': '#FFFFFF',
+        'on-surface': '#4A1D34',
+        'surface-slate': '#FFF7FA',
+        'on-surface-slate': '#4A1D34',
+        'surface-muted': '#FCE7F3',
+        'on-surface-muted': '#6B3852',
+        'border-subtle': '#F5DCE6',
+        'border-strong': '#E8BFD0',
+        'text-secondary': '#6B3852',
+        'text-muted': '#7D4460',
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'success-soft': '#ECFDF5',
+        'on-success-soft': '#065F46',
+        'warning': '#D97706',
+        'on-warning': '#2A2A2A',
+        'warning-soft': '#FFFBEB',
+        'on-warning-soft': '#92400E',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-soft': '#FEF2F2',
+        'on-error-soft': '#991B1B',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-mobile': '40px',
+        'page-margin': '24px',
+        'page-margin-mobile': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.3px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Top Navigation Bar -->
+  <header class="sticky top-0 z-30 border-b border-border-subtle bg-surface">
+    <div class="max-w-7xl mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+      <a href="../beranda-desktop/BerandaDesktop.html" class="flex items-center gap-gutter-sm shrink-0">
+        <span class="w-9 h-9 rounded bg-navy flex items-center justify-center text-on-navy">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2L3 7V17L12 22L21 17V7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+            <path d="M12 8V16M8 10L12 8L16 10" stroke="#F9A8D4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </span>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-on-surface leading-none" data-design-text-token="title-md">IICN</span>
+          <span class="font-label text-label-sm text-text-muted leading-none mt-1" data-design-text-token="label-sm">Nusantara Tech Institute</span>
+        </div>
+      </a>
+
+      <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-gutter-lg">
+        <a href="../beranda-desktop/BerandaDesktop.html" class="font-label text-label-lg text-primary" data-design-text-token="label-lg">Beranda</a>
+        <a href="#visi-misi" class="font-label text-label-lg text-text-secondary hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Profil</a>
+        <a href="../program-studi-fasilitas/ProgramStudiFasilitas.html" class="font-label text-label-lg text-text-secondary hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Program Studi</a>
+        <a href="../portofolio-proyek/PortofolioProyek.html" class="font-label text-label-lg text-text-secondary hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Portofolio</a>
+        <div class="relative" id="nav-informasi-wrapper">
+          <button id="nav-informasi-toggle" type="button" aria-expanded="false" aria-haspopup="true" class="inline-flex items-center gap-1 font-label text-label-lg text-text-secondary hover:text-on-surface transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary rounded">
+            <span data-design-text-token="label-lg">Informasi</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+          </button>
+          <div id="nav-informasi-menu" hidden role="menu" aria-labelledby="nav-informasi-toggle" class="absolute left-0 top-full mt-2 w-48 rounded-md border border-border-subtle bg-surface py-1.5 shadow-sm z-40">
+            <a href="../berita-pengumuman/BeritaPengumuman.html" role="menuitem" class="block px-4 py-2 font-label text-label-md text-text-secondary hover:bg-surface-slate hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-md">Berita</a>
+            <a href="../berita-pengumuman/BeritaPengumuman.html#pengumuman" role="menuitem" class="block px-4 py-2 font-label text-label-md text-text-secondary hover:bg-surface-slate hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-md">Pengumuman</a>
+          </div>
+        </div>
+        <a href="../program-studi-fasilitas/ProgramStudiFasilitas.html#fasilitas" class="font-label text-label-lg text-text-secondary hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Fasilitas</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero Section -->
+    <section class="bg-surface-slate border-b border-border-subtle py-section">
+      <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+          <div class="inline-flex items-center gap-gutter-sm self-start rounded-full bg-cyan-soft px-3.5 py-1.5 text-on-cyan-soft">
+            <span class="w-2 h-2 rounded-full bg-cyan" aria-hidden="true"></span>
+            <span class="font-label text-label-md" data-design-text-token="label-md">Penerimaan Mahasiswa Baru 2026/2027</span>
+          </div>
+          <h1 class="font-display text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+            Mencetak Talenta Digital &amp; Inovator Kota Cerdas
+          </h1>
+          <p class="font-body text-body-lg text-text-secondary max-w-prose text-pretty" data-design-text-token="body-lg">
+            Institut Informatika Cerdas Nusantara (IICN) memadukan kurikulum rekayasa perangkat lunak, kecerdasan buatan, dan komputasi awan dengan riset terapan untuk membangun infrastruktur digital Indonesia.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <a href="../portofolio-proyek/PortofolioProyek.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm rounded bg-primary px-gutter-lg py-3 text-on-primary transition-colors duration-state-change hover:bg-primary-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Jelajahi Portofolio</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="../program-studi-fasilitas/ProgramStudiFasilitas.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm rounded border border-border-subtle bg-surface px-gutter-lg py-3 text-on-surface transition-colors duration-state-change hover:bg-surface-muted focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Lihat Program Studi</span>
+            </a>
+          </div>
+          <div class="grid grid-cols-3 gap-gutter-md pt-gutter-md border-t border-border-subtle">
+            <div>
+              <p class="font-headline text-headline-md text-on-surface tabular-nums" data-design-text-token="headline-md">124+</p>
+              <p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Proyek Mahasiswa</p>
+            </div>
+            <div>
+              <p class="font-headline text-headline-md text-on-surface tabular-nums" data-design-text-token="headline-md">94%</p>
+              <p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Serapan Industri</p>
+            </div>
+            <div>
+              <p class="font-headline text-headline-md text-on-surface tabular-nums" data-design-text-token="headline-md">18</p>
+              <p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Mitra Teknologi</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="rounded-lg border border-border-subtle bg-surface p-gutter-sm">
+            <img src="images/image_1.png" alt="Gedung Kampus Utama Institut Informatika Cerdas Nusantara" class="w-full aspect-video object-cover rounded-md">
+            <div class="px-gutter-sm py-gutter-md flex items-center justify-between gap-gutter-md">
+              <div>
+                <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Kampus Inovasi IICN Bandung</p>
+                <p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Pusat Riset AI, IoT &amp; Komputasi Kota Cerdas</p>
+              </div>
+              <span class="inline-flex items-center gap-1 rounded-full bg-primary-soft px-3 py-1 text-on-primary-soft font-label text-label-md" data-design-text-token="label-md">
+                Akreditasi Unggul
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sambutan Rektor -->
+    <section class="py-section bg-surface">
+      <div class="max-w-7xl mx-auto px-page-margin">
+        <div class="rounded-lg border border-border-subtle bg-surface-slate p-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-center">
+          <div class="md:col-span-4 flex flex-col items-start gap-gutter-md">
+            <img src="images/image_2.png" alt="Potret Prof. Dr. Ir. Hendrawan Wijaya, M.Kom." class="w-48 h-48 rounded-md object-cover border border-border-subtle">
+            <div>
+              <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Prof. Dr. Ir. Hendrawan Wijaya, M.Kom.</h2>
+              <p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Rektor Institut Informatika Cerdas Nusantara</p>
+            </div>
+          </div>
+          <div class="md:col-span-8 flex flex-col gap-gutter-md">
+            <span class="font-label text-label-md text-primary uppercase tracking-wider" data-design-text-token="label-md">Sambutan Rektor</span>
+            <blockquote class="font-headline text-headline-md text-on-surface text-pretty" data-design-text-token="headline-md">
+              “Pendidikan tinggi teknologi tidak cukup berhenti pada teori kelas. Di IICN, setiap mahasiswa didorong membangun solusi nyata yang terukur—dari arsitektur perangkat lunak hingga sistem kota cerdas yang berdampak langsung bagi masyarakat.”
+            </blockquote>
+            <p class="font-body text-body-md text-text-secondary max-w-prose text-pretty" data-design-text-token="body-md">
+              Melalui kolaborasi erat antara dosen peneliti, laboratorium berstandar industri, dan portofolio proyek terbuka, kami mempersiapkan lulusan yang siap memimpin transformasi digital nasional.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visi & Misi Ringkas -->
+    <section id="visi-misi" class="py-section bg-surface-slate border-y border-border-subtle">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-lg">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md">
+          <div>
+            <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Visi &amp; Misi Ringkas</h2>
+            <p class="font-body text-body-md text-text-secondary mt-1" data-design-text-token="body-md">Arah strategis IICN menuju pusat unggulan rekayasa informatika nasional.</p>
+          </div>
+          <a href="../program-studi-fasilitas/ProgramStudiFasilitas.html" class="inline-flex items-center gap-1 font-label text-label-lg text-primary hover:text-primary-hover" data-design-text-token="label-lg">
+            <span>Lihat Profil Lengkap</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+          <article class="rounded-md border border-border-subtle bg-surface p-gutter-lg flex flex-col gap-gutter-sm h-full">
+            <div class="w-10 h-10 rounded bg-primary-soft text-on-primary-soft flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">visibility</span>
+            </div>
+            <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Visi Institusi</h3>
+            <p class="font-body text-body-md text-text-secondary text-pretty" data-design-text-token="body-md">
+              Menjadi institut teknologi informatika rujukan di Asia Tenggara pada tahun 2035 dalam pengembangan talenta digital, riset kecerdasan buatan terapan, dan inovasi ekosistem kota cerdas yang berkelanjutan.
+            </p>
+          </article>
+
+          <article class="rounded-md border border-border-subtle bg-surface p-gutter-lg flex flex-col gap-gutter-sm h-full">
+            <div class="w-10 h-10 rounded bg-cyan-soft text-on-cyan-soft flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">flag</span>
+            </div>
+            <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Misi Utama</h3>
+            <ul class="font-body text-body-md text-text-secondary flex flex-col gap-gutter-xs list-disc pl-5">
+              <li>Menyelenggarakan pendidikan informatika berbasis proyek dan standar rekayasa modern.</li>
+              <li>Menghasilkan riset terapan di bidang AI, IoT, dan sains data untuk layanan publik.</li>
+              <li>Memperluas jejaring kemitraan industri guna mempercepat hilirisasi karya mahasiswa.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Program Studi Unggulan -->
+    <section class="py-section bg-surface">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-lg">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md">
+          <div>
+            <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Program Studi Unggulan</h2>
+            <p class="font-body text-body-md text-text-secondary mt-1" data-design-text-token="body-md">Kurikulum terstruktur untuk karir rekayasa perangkat lunak, kota cerdas, dan sains data.</p>
+          </div>
+          <a href="../program-studi-fasilitas/ProgramStudiFasilitas.html" class="inline-flex items-center gap-1 font-label text-label-lg text-primary hover:text-primary-hover" data-design-text-token="label-lg">
+            <span>Semua Program Studi</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md border border-border-subtle bg-surface p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="w-10 h-10 rounded bg-primary-soft text-on-primary-soft flex items-center justify-center">
+                  <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">code</span>
+                </span>
+                <span class="rounded-full bg-cyan-soft px-3 py-1 font-label text-label-md text-on-cyan-soft" data-design-text-token="label-md">Akreditasi Unggul</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-on-surface mt-1" data-design-text-token="headline-sm">S1 Informatika</h3>
+              <p class="font-body text-body-md text-text-secondary text-pretty" data-design-text-token="body-md">
+                Mendalami rekayasa perangkat lunak, keamanan siber, komputasi awan, dan pengembangan sistem kecerdasan buatan.
+              </p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-border-subtle flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-text-muted tabular-nums" data-design-text-token="mono-sm">144 SKS • 8 Semester</span>
+              <a href="../program-studi-fasilitas/ProgramStudiFasilitas.html" class="font-label text-label-md text-primary hover:text-primary-hover" data-design-text-token="label-md">Detail Prodi</a>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md border border-border-subtle bg-surface p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="w-10 h-10 rounded bg-primary-soft text-on-primary-soft flex items-center justify-center">
+                  <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">location_city</span>
+                </span>
+                <span class="rounded-full bg-cyan-soft px-3 py-1 font-label text-label-md text-on-cyan-soft" data-design-text-token="label-md">Akreditasi Unggul</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-on-surface mt-1" data-design-text-token="headline-sm">S1 Sistem Informasi Kota Cerdas</h3>
+              <p class="font-body text-body-md text-text-secondary text-pretty" data-design-text-token="body-md">
+                Integrasi Internet of Things (IoT), tata kelola sistem pemerintahan elektronik, dan arsitektur layanan publik digital.
+              </p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-border-subtle flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-text-muted tabular-nums" data-design-text-token="mono-sm">144 SKS • 8 Semester</span>
+              <a href="../program-studi-fasilitas/ProgramStudiFasilitas.html" class="font-label text-label-md text-primary hover:text-primary-hover" data-design-text-token="label-md">Detail Prodi</a>
+            </footer>
+          </article>
+
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md border border-border-subtle bg-surface p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="w-10 h-10 rounded bg-primary-soft text-on-primary-soft flex items-center justify-center">
+                  <span class="material-symbols-outlined text-headline-sm" aria-hidden="true">analytics</span>
+                </span>
+                <span class="rounded-full bg-primary-soft px-3 py-1 font-label text-label-md text-on-primary-soft" data-design-text-token="label-md">Baik Sekali</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-on-surface mt-1" data-design-text-token="headline-sm">S1 Sains Data</h3>
+              <p class="font-body text-body-md text-text-secondary text-pretty" data-design-text-token="body-md">
+                Pemodelan machine learning, rekayasa data berskala besar, dan visualisasi analitik untuk pengambilan keputusan.
+              </p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-border-subtle flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-text-muted tabular-nums" data-design-text-token="mono-sm">144 SKS • 8 Semester</span>
+              <a href="../program-studi-fasilitas/ProgramStudiFasilitas.html" class="font-label text-label-md text-primary hover:text-primary-hover" data-design-text-token="label-md">Detail Prodi</a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portofolio Proyek Mahasiswa (Featured Highlight) -->
+    <section class="py-section bg-surface-slate border-y border-border-subtle">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-lg">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md">
+          <div>
+            <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Portofolio Proyek Mahasiswa</h2>
+            <p class="font-body text-body-md text-text-secondary mt-1" data-design-text-token="body-md">Karya teknologi terpilih hasil tugas akhir, riset laboratorium, dan kompetisi nasional.</p>
+          </div>
+          <a href="../portofolio-proyek/PortofolioProyek.html" class="inline-flex items-center gap-1 font-label text-label-lg text-primary hover:text-primary-hover" data-design-text-token="label-lg">
+            <span>Jelajahi Semua Proyek</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="rounded-md border border-border-subtle bg-surface overflow-hidden flex flex-col justify-between h-full">
+            <div>
+              <a href="../detail-proyek/DetailProyek.html" class="block aspect-video bg-surface-muted overflow-hidden">
+                <img src="images/image_3.png" alt="Pratinjau Sistem Deteksi Banjir IoT" class="w-full h-full object-cover">
+              </a>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <a href="../detail-proyek/DetailProyek.html" class="font-title text-title-md text-on-surface hover:text-primary transition-colors duration-state-change" data-design-text-token="title-md">
+                  Sistem Deteksi Banjir &amp; Peringatan Dini IoT
+                </a>
+                <p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Raka Pratama • S1 Sistem Informasi Kota Cerdas</p>
+                <div class="flex flex-wrap gap-gutter-xs pt-1">
+                  <a href="../portofolio-proyek/PortofolioProyek.html" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center rounded-full bg-cyan-soft px-3 py-1 text-on-cyan-soft font-label text-label-md hover:bg-primary-soft hover:text-on-primary-soft" data-design-text-token="label-md">IoT</a>
+                  <a href="../portofolio-proyek/PortofolioProyek.html" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center rounded-full bg-cyan-soft px-3 py-1 text-on-cyan-soft font-label text-label-md hover:bg-primary-soft hover:text-on-primary-soft" data-design-text-token="label-md">Laravel</a>
+                  <a href="../portofolio-proyek/PortofolioProyek.html" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center rounded-full bg-cyan-soft px-3 py-1 text-on-cyan-soft font-label text-label-md hover:bg-primary-soft hover:text-on-primary-soft" data-design-text-token="label-md">Tailwind</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="rounded-md border border-border-subtle bg-surface overflow-hidden flex flex-col justify-between h-full">
+            <div>
+              <a href="../detail-proyek/DetailProyek.html" class="block aspect-video bg-surface-muted overflow-hidden">
+                <img src="images/image_4.png" alt="Pratinjau Klasifikasi Motif Batik Berbasis Vision AI" class="w-full h-full object-cover">
+              </a>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <a href="../detail-proyek/DetailProyek.html" class="font-title text-title-md text-on-surface hover:text-primary transition-colors duration-state-change" data-design-text-token="title-md">
+                  Klasifikasi Motif Batik Nusantara Berbasis Vision AI
+                </a>
+                <p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Siti Rahmawati • S1 Sains Data</p>
+                <div class="flex flex-wrap gap-gutter-xs pt-1">
+                  <a href="../portofolio-proyek/PortofolioProyek.html" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center rounded-full bg-cyan-soft px-3 py-1 text-on-cyan-soft font-label text-label-md hover:bg-primary-soft hover:text-on-primary-soft" data-design-text-token="label-md">AI</a>
+                  <a href="../portofolio-proyek/PortofolioProyek.html" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center rounded-full bg-cyan-soft px-3 py-1 text-on-cyan-soft font-label text-label-md hover:bg-primary-soft hover:text-on-primary-soft" data-design-text-token="label-md">UI/UX</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="rounded-md border border-border-subtle bg-surface overflow-hidden flex flex-col justify-between h-full">
+            <div>
+              <a href="../detail-proyek/DetailProyek.html" class="block aspect-video bg-surface-muted overflow-hidden">
+                <img src="images/image_5.png" alt="Pratinjau Platform Orkestrasi Lab Cloud Kampus" class="w-full h-full object-cover">
+              </a>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <a href="../detail-proyek/DetailProyek.html" class="font-title text-title-md text-on-surface hover:text-primary transition-colors duration-state-change" data-design-text-token="title-md">
+                  Platform Orkestrasi Praktikum Cloud Kampus
+                </a>
+                <p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Bagas Adi Nugroho • S1 Informatika</p>
+                <div class="flex flex-wrap gap-gutter-xs pt-1">
+                  <a href="../portofolio-proyek/PortofolioProyek.html" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center rounded-full bg-cyan-soft px-3 py-1 text-on-cyan-soft font-label text-label-md hover:bg-primary-soft hover:text-on-primary-soft" data-design-text-token="label-md">Cloud</a>
+                  <a href="../portofolio-proyek/PortofolioProyek.html" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" class="inline-flex items-center rounded-full bg-cyan-soft px-3 py-1 text-on-cyan-soft font-label text-label-md hover:bg-primary-soft hover:text-on-primary-soft" data-design-text-token="label-md">Laravel</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Berita & Pengumuman Terbaru -->
+    <section class="py-section bg-surface">
+      <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+        <!-- Berita Terbaru -->
+        <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Berita Terbaru</h2>
+            <a href="../berita-pengumuman/BeritaPengumuman.html" class="font-label text-label-lg text-primary hover:text-primary-hover" data-design-text-token="label-lg">Semua Berita</a>
+          </div>
+          <div class="flex flex-col gap-gutter-md">
+            <a href="../detail-berita/DetailBerita.html" class="group rounded-md border border-border-subtle bg-surface p-gutter-md grid grid-cols-1 sm:grid-cols-12 gap-gutter-md items-center hover:border-primary transition-colors duration-state-change">
+              <img src="images/image_6.png" alt="Peresmian Lab AI Nusantara" class="sm:col-span-4 w-full aspect-video object-cover rounded">
+              <div class="sm:col-span-8 flex flex-col gap-gutter-xs">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="rounded-full bg-primary-soft px-2.5 py-0.5 font-label text-label-md text-on-primary-soft" data-design-text-token="label-md">Berita Kampus</span>
+                  <span class="font-body text-body-sm text-text-muted tabular-nums" data-design-text-token="body-sm">18 Des 2026</span>
+                </div>
+                <h3 class="font-title text-title-md text-on-surface group-hover:text-primary transition-colors duration-state-change" data-design-text-token="title-md">
+                  IICN Resmikan Laboratorium Komputasi AI &amp; Big Data Generasi Baru
+                </h3>
+                <p class="font-body text-body-sm text-text-secondary line-clamp-2" data-design-text-token="body-sm">
+                  Dilengkapi klaster GPU riset untuk mendukung tugas akhir mahasiswa Sains Data dan Informatika.
+                </p>
+              </div>
+            </a>
+
+            <a href="../detail-berita/DetailBerita.html" class="group rounded-md border border-border-subtle bg-surface p-gutter-md flex flex-col gap-gutter-xs hover:border-primary transition-colors duration-state-change">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="rounded-full bg-cyan-soft px-2.5 py-0.5 font-label text-label-md text-on-cyan-soft" data-design-text-token="label-md">Prestasi</span>
+                <span class="font-body text-body-sm text-text-muted tabular-nums" data-design-text-token="body-sm">12 Des 2026</span>
+              </div>
+              <h3 class="font-title text-title-md text-on-surface group-hover:text-primary transition-colors duration-state-change" data-design-text-token="title-md">
+                Tim Mahasiswa IICN Raih Juara 1 Hackathon Kota Cerdas Nasional 2026
+              </h3>
+              <p class="font-body text-body-sm text-text-secondary" data-design-text-token="body-sm">
+                Purwarupa optimasi rute transportasi publik berbasis prediksi kepadatan mengungguli 64 tim perguruan tinggi.
+              </p>
+            </a>
+          </div>
+        </div>
+
+        <!-- Pengumuman Terbaru -->
+        <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Pengumuman</h2>
+            <a href="../berita-pengumuman/BeritaPengumuman.html#pengumuman" class="font-label text-label-lg text-primary hover:text-primary-hover" data-design-text-token="label-lg">Arsip</a>
+          </div>
+          <div class="rounded-md border border-border-subtle bg-surface-slate divide-y divide-border-subtle">
+            <a href="../detail-berita/DetailBerita.html" class="block p-gutter-md hover:bg-surface transition-colors duration-state-change">
+              <div class="flex items-center justify-between gap-gutter-sm mb-1">
+                <span class="rounded-full bg-warning-soft px-2.5 py-0.5 font-label text-label-md text-on-warning-soft" data-design-text-token="label-md">Akademik</span>
+                <span class="font-mono text-mono-sm text-text-muted tabular-nums" data-design-text-token="mono-sm">20 Des 2026</span>
+              </div>
+              <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Jadwal Pengisian KRS Semester Genap 2026/2027</p>
+            </a>
+            <a href="../detail-berita/DetailBerita.html" class="block p-gutter-md hover:bg-surface transition-colors duration-state-change">
+              <div class="flex items-center justify-between gap-gutter-sm mb-1">
+                <span class="rounded-full bg-cyan-soft px-2.5 py-0.5 font-label text-label-md text-on-cyan-soft" data-design-text-token="label-md">Beasiswa</span>
+                <span class="font-mono text-mono-sm text-text-muted tabular-nums" data-design-text-token="mono-sm">15 Des 2026</span>
+              </div>
+              <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Pembukaan Beasiswa Talenta Digital Nusantara Gelombang II</p>
+            </a>
+            <a href="../detail-berita/DetailBerita.html" class="block p-gutter-md hover:bg-surface transition-colors duration-state-change">
+              <div class="flex items-center justify-between gap-gutter-sm mb-1">
+                <span class="rounded-full bg-primary-soft px-2.5 py-0.5 font-label text-label-md text-on-primary-soft" data-design-text-token="label-md">Seminar</span>
+                <span class="font-mono text-mono-sm text-text-muted tabular-nums" data-design-text-token="mono-sm">10 Des 2026</span>
+              </div>
+              <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Kuliah Umum Arsitektur Microservices &amp; Cloud Native</p>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fasilitas Kampus -->
+    <section class="py-section bg-surface-slate border-t border-border-subtle">
+      <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-lg">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md">
+          <div>
+            <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Fasilitas Kampus</h2>
+            <p class="font-body text-body-md text-text-secondary mt-1" data-design-text-token="body-md">Infrastruktur riset dan ruang kolaborasi terbuka bagi seluruh mahasiswa IICN.</p>
+          </div>
+          <a href="../program-studi-fasilitas/ProgramStudiFasilitas.html#fasilitas" class="font-label text-label-lg text-primary hover:text-primary-hover" data-design-text-token="label-lg">Lihat Semua Fasilitas</a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="rounded-md border border-border-subtle bg-surface overflow-hidden flex flex-col h-full">
+            <img src="images/image_6.png" alt="Lab AI dan Data" class="w-full aspect-video object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Lab AI &amp; Data</h3>
+              <p class="font-body text-body-sm text-text-secondary" data-design-text-token="body-sm">Workstation GPU multi-node untuk pelatihan model deep learning dan analitik data skala besar.</p>
+            </div>
+          </article>
+
+          <article class="rounded-md border border-border-subtle bg-surface overflow-hidden flex flex-col h-full">
+            <img src="images/image_5.png" alt="Lab Jaringan dan Cloud" class="w-full aspect-video object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Lab Jaringan &amp; Cloud</h3>
+              <p class="font-body text-body-sm text-text-secondary" data-design-text-token="body-sm">Simulasi infrastruktur jaringan terkelola, klaster Kubernetes, dan laboratorium keamanan siber.</p>
+            </div>
+          </article>
+
+          <article class="rounded-md border border-border-subtle bg-surface overflow-hidden flex flex-col h-full">
+            <img src="images/image_7.png" alt="Co-Working Space IICN" class="w-full aspect-video object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Co-Working Space</h3>
+              <p class="font-body text-body-sm text-text-secondary" data-design-text-token="body-sm">Ruang kerja kolaboratif berkecepatan tinggi untuk inkubasi startup dan diskusi proyek tim.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Dark Navy Footer -->
+  <footer class="bg-navy text-on-navy py-section">
+    <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+      <div class="md:col-span-5 flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="w-9 h-9 rounded bg-primary flex items-center justify-center text-on-primary">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 2L3 7V17L12 22L21 17V7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+              <path d="M12 8V16M8 10L12 8L16 10" stroke="#F9A8D4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </span>
+          <span class="font-headline text-headline-sm text-on-navy" data-design-text-token="headline-sm">Institut Informatika Cerdas Nusantara</span>
+        </div>
+        <p class="font-body text-body-md text-border-strong max-w-prose" data-design-text-token="body-md">
+          Jl. Teknologi Raya No. 88, Kawasan Sains Nusantara, Bandung, Jawa Barat 40257
+        </p>
+        <div class="flex flex-col gap-gutter-xs font-body text-body-sm text-border-subtle">
+          <span>Email: info@iicn.ac.id</span>
+          <span class="tabular-nums">Telepon: (022) 8890-4100</span>
+        </div>
+      </div>
+
+      <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+        <h3 class="font-label text-label-lg text-on-navy" data-design-text-token="label-lg">Navigasi Cepat</h3>
+        <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-border-strong">
+          <li><a href="../beranda-desktop/BerandaDesktop.html" class="hover:text-on-navy">Beranda</a></li>
+          <li><a href="../program-studi-fasilitas/ProgramStudiFasilitas.html" class="hover:text-on-navy">Program Studi</a></li>
+          <li><a href="../portofolio-proyek/PortofolioProyek.html" class="hover:text-on-navy">Portofolio Proyek</a></li>
+          <li><a href="../berita-pengumuman/BeritaPengumuman.html" class="hover:text-on-navy">Berita &amp; Pengumuman</a></li>
+          <li><a href="../program-studi-fasilitas/ProgramStudiFasilitas.html#fasilitas" class="hover:text-on-navy">Fasilitas Kampus</a></li>
+        </ul>
+      </div>
+
+      <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+        <h3 class="font-label text-label-lg text-on-navy" data-design-text-token="label-lg">Portal Internal</h3>
+        <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-border-strong">
+          <li><a href="../admin-dashboard/AdminDashboard.html" class="hover:text-on-navy">Dasbor Pengelola Konten</a></li>
+          <li><a href="../portofolio-proyek/PortofolioProyek.html" class="hover:text-on-navy">Repositori Tugas Akhir</a></li>
+        </ul>
+        <div class="pt-gutter-xs">
+          <a href="../login-admin/LoginAdmin.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-xs rounded bg-primary px-4 py-2 text-on-primary transition-colors duration-state-change hover:bg-primary-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">admin_panel_settings</span>
+            <span class="font-label text-label-md" data-design-text-token="label-md">Login Admin</span>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-page-margin mt-gutter-xl pt-gutter-lg border-t border-navy-muted flex flex-wrap items-center justify-between gap-gutter-md font-body text-body-sm text-border-strong">
+      <span>© 2026 Institut Informatika Cerdas Nusantara (IICN). Seluruh hak cipta dilindungi.</span>
+      <span>Portal Akademik &amp; Portofolio Mahasiswa</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('nav-informasi-toggle');
+      var menu = document.getElementById('nav-informasi-menu');
+      var wrapper = document.getElementById('nav-informasi-wrapper');
+      if (toggle && menu && wrapper) {
+        toggle.addEventListener('click', function (e) {
+          e.stopPropagation();
+          var isHidden = menu.hasAttribute('hidden');
+          if (isHidden) {
+            menu.removeAttribute('hidden');
+            toggle.setAttribute('aria-expanded', 'true');
+          } else {
+            menu.setAttribute('hidden', '');
+            toggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+        document.addEventListener('click', function (e) {
+          if (!wrapper.contains(e.target)) {
+            menu.setAttribute('hidden', '');
+            toggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape') {
+            menu.setAttribute('hidden', '');
+            toggle.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

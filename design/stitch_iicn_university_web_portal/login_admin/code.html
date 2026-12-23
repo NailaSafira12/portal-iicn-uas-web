@@ -1,0 +1,167 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Admin — Portal IICN</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#BE185D',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#9D174D',
+        'primary-soft': '#FCE7F3',
+        'on-primary-soft': '#9D174D',
+        'navy': '#4A1D34',
+        'on-navy': '#FFFFFF',
+        'navy-muted': '#612745',
+        'on-navy-muted': '#FFF7FA',
+        'cyan': '#F9A8D4',
+        'on-cyan': '#4A1D34',
+        'cyan-soft': '#FCE7F3',
+        'on-cyan-soft': '#9D174D',
+        'surface': '#FFFFFF',
+        'on-surface': '#4A1D34',
+        'surface-slate': '#FFF7FA',
+        'on-surface-slate': '#4A1D34',
+        'surface-muted': '#FCE7F3',
+        'on-surface-muted': '#6B3852',
+        'border-subtle': '#F5DCE6',
+        'border-strong': '#E8BFD0',
+        'text-secondary': '#6B3852',
+        'text-muted': '#7D4460',
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'success-soft': '#ECFDF5',
+        'on-success-soft': '#065F46',
+        'warning': '#D97706',
+        'on-warning': '#2A2A2A',
+        'warning-soft': '#FFFBEB',
+        'on-warning-soft': '#92400E',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-soft': '#FEF2F2',
+        'on-error-soft': '#991B1B',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-mobile': '40px',
+        'page-margin': '24px',
+        'page-margin-mobile': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.3px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-surface-slate text-on-surface font-body min-h-[1024px] flex flex-col justify-center items-center p-page-margin" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <main class="w-full max-w-md flex flex-col gap-gutter-lg">
+    <div class="flex flex-col items-center text-center gap-gutter-sm">
+      <a href="../beranda-desktop/BerandaDesktop.html" class="w-12 h-12 rounded-md bg-navy flex items-center justify-center text-on-navy">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 2L3 7V17L12 22L21 17V7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+          <path d="M12 8V16M8 10L12 8L16 10" stroke="#F9A8D4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+      </a>
+      <h1 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Panel Admin IICN</h1>
+      <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">
+        Masuk untuk mengelola portofolio proyek, berita, dan data akademik kampus.
+      </p>
+    </div>
+
+    <div class="rounded-lg border border-border-subtle bg-surface p-gutter-xl flex flex-col gap-gutter-lg">
+      <form action="../admin-dashboard/AdminDashboard.html" class="flex flex-col gap-gutter-md">
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Email</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined absolute left-3 text-text-muted text-title-md pointer-events-none" aria-hidden="true">mail</span>
+            <input type="email" required placeholder="admin@iicn.ac.id" inputmode="email" class="w-full rounded border border-border-subtle bg-surface pl-10 pr-3 py-2.5 font-body text-body-md text-on-surface placeholder:text-text-muted focus:border-primary focus:ring-1 focus:ring-primary">
+          </div>
+        </label>
+
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="password" class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Password</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined absolute left-3 text-text-muted text-title-md pointer-events-none" aria-hidden="true">lock</span>
+            <input type="password" required placeholder="Masukkan kata sandi" autocomplete="current-password" class="w-full rounded border border-border-subtle bg-surface pl-10 pr-3 py-2.5 font-body text-body-md text-on-surface placeholder:text-text-muted focus:border-primary focus:ring-1 focus:ring-primary">
+          </div>
+        </label>
+
+        <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="mt-2 w-full inline-flex items-center justify-center rounded bg-primary px-gutter-lg py-2.5 text-on-primary transition-colors duration-state-change hover:bg-primary-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Masuk</span>
+        </button>
+      </form>
+    </div>
+
+    <div class="text-center">
+      <a href="../beranda-desktop/BerandaDesktop.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-text-secondary hover:text-primary" data-design-text-token="label-md">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+        <span>Kembali ke Beranda Portal</span>
+      </a>
+    </div>
+  </main>
+
+
+
+</body></html>

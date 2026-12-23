@@ -1,0 +1,361 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda Mobile — Institut Informatika Cerdas Nusantara (IICN)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#BE185D',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#9D174D',
+        'primary-soft': '#FCE7F3',
+        'on-primary-soft': '#9D174D',
+        'navy': '#4A1D34',
+        'on-navy': '#FFFFFF',
+        'navy-muted': '#612745',
+        'on-navy-muted': '#FFF7FA',
+        'cyan': '#F9A8D4',
+        'on-cyan': '#4A1D34',
+        'cyan-soft': '#FCE7F3',
+        'on-cyan-soft': '#9D174D',
+        'surface': '#FFFFFF',
+        'on-surface': '#4A1D34',
+        'surface-slate': '#FFF7FA',
+        'on-surface-slate': '#4A1D34',
+        'surface-muted': '#FCE7F3',
+        'on-surface-muted': '#6B3852',
+        'border-subtle': '#F5DCE6',
+        'border-strong': '#E8BFD0',
+        'text-secondary': '#6B3852',
+        'text-muted': '#7D4460',
+        'success': '#059669',
+        'on-success': '#1C1C1C',
+        'success-soft': '#ECFDF5',
+        'on-success-soft': '#065F46',
+        'warning': '#D97706',
+        'on-warning': '#2A2A2A',
+        'warning-soft': '#FFFBEB',
+        'on-warning-soft': '#92400E',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+        'error-soft': '#FEF2F2',
+        'on-error-soft': '#991B1B',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-mobile': '40px',
+        'page-margin': '24px',
+        'page-margin-mobile': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.3px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- Mobile Top Navigation Bar -->
+  <header class="sticky top-0 z-30 border-b border-border-subtle bg-surface">
+    <div class="px-page-margin-mobile h-16 flex items-center justify-between gap-gutter-sm">
+      <a href="../beranda-mobile/BerandaMobile.html" class="flex items-center gap-gutter-sm">
+        <span class="w-8 h-8 rounded bg-navy flex items-center justify-center text-on-navy">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2L3 7V17L12 22L21 17V7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path>
+            <path d="M12 8V16M8 10L12 8L16 10" stroke="#F9A8D4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+        </span>
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-on-surface leading-none" data-design-text-token="title-md">IICN</span>
+          <span class="font-label text-label-sm text-text-muted leading-none mt-0.5" data-design-text-token="label-sm">Nusantara Tech</span>
+        </div>
+      </a>
+
+      <button id="mobile-menu-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-10 h-10 rounded border border-border-subtle bg-surface text-on-surface hover:bg-surface-slate">
+        <span class="material-symbols-outlined text-headline-sm">menu</span>
+      </button>
+    </div>
+
+    <!-- Collapsible Mobile Menu -->
+    <nav id="mobile-nav-drawer" hidden aria-label="Menu Mobile" class="border-t border-border-subtle bg-surface px-page-margin-mobile py-gutter-md flex flex-col gap-gutter-sm">
+      <a href="../beranda-mobile/BerandaMobile.html" class="py-2 font-label text-label-lg text-primary" data-design-text-token="label-lg">Beranda</a>
+      <a href="#visi-misi-mobile" class="py-2 font-label text-label-lg text-text-secondary" data-design-text-token="label-lg">Profil</a>
+      <a href="../program-studi-fasilitas/ProgramStudiFasilitas.html" class="py-2 font-label text-label-lg text-text-secondary" data-design-text-token="label-lg">Program Studi</a>
+      <a href="../portofolio-proyek/PortofolioProyek.html" class="py-2 font-label text-label-lg text-text-secondary" data-design-text-token="label-lg">Portofolio</a>
+      <div class="flex flex-col">
+        <button id="mobile-informasi-toggle" type="button" aria-expanded="false" class="py-2 flex items-center justify-between font-label text-label-lg text-text-secondary text-left">
+          <span data-design-text-token="label-lg">Informasi</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">expand_more</span>
+        </button>
+        <div id="mobile-informasi-menu" hidden class="pl-gutter-md flex flex-col gap-gutter-xs pb-1 border-l border-border-subtle ml-1">
+          <a href="../berita-pengumuman/BeritaPengumuman.html" class="py-1.5 font-label text-label-md text-text-secondary" data-design-text-token="label-md">Berita</a>
+          <a href="../berita-pengumuman/BeritaPengumuman.html#pengumuman" class="py-1.5 font-label text-label-md text-text-secondary" data-design-text-token="label-md">Pengumuman</a>
+        </div>
+      </div>
+      <a href="../program-studi-fasilitas/ProgramStudiFasilitas.html#fasilitas" class="py-2 font-label text-label-lg text-text-secondary" data-design-text-token="label-lg">Fasilitas</a>
+    </nav>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero Section -->
+    <section class="bg-surface-slate border-b border-border-subtle py-section-mobile px-page-margin-mobile flex flex-col gap-gutter-lg">
+      <div class="inline-flex items-center gap-gutter-xs self-start rounded-full bg-cyan-soft px-3 py-1 text-on-cyan-soft">
+        <span class="w-2 h-2 rounded-full bg-cyan" aria-hidden="true"></span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">PMB 2026/2027 Dibuka</span>
+      </div>
+      <h1 class="font-display text-display-lg-mobile text-on-surface text-balance" data-design-text-token="display-lg-mobile">
+        Mencetak Talenta Digital &amp; Inovator Kota Cerdas
+      </h1>
+      <p class="font-body text-body-md text-text-secondary text-pretty" data-design-text-token="body-md">
+        Institut Informatika Cerdas Nusantara (IICN) memadukan kurikulum rekayasa perangkat lunak, AI, dan riset terapan untuk membangun infrastruktur digital Indonesia.
+      </p>
+      <div class="flex flex-col gap-gutter-sm">
+        <a href="../portofolio-proyek/PortofolioProyek.html" class="w-full inline-flex items-center justify-center gap-gutter-sm rounded bg-primary px-gutter-lg py-3 text-on-primary font-label text-label-lg" data-design-text-token="label-lg">
+          <span>Jelajahi Portofolio</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+        </a>
+        <a href="../program-studi-fasilitas/ProgramStudiFasilitas.html" class="w-full inline-flex items-center justify-center rounded border border-border-subtle bg-surface px-gutter-lg py-3 text-on-surface font-label text-label-lg" data-design-text-token="label-lg">
+          Lihat Program Studi
+        </a>
+      </div>
+      <div class="rounded-md border border-border-subtle bg-surface p-gutter-xs">
+        <img src="images/image_1.png" alt="Kampus IICN Bandung" class="w-full aspect-video object-cover rounded">
+      </div>
+    </section>
+
+    <!-- Sambutan Rektor -->
+    <section class="py-section-mobile px-page-margin-mobile bg-surface">
+      <div class="rounded-md border border-border-subtle bg-surface-slate p-gutter-md flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-md">
+          <img src="images/image_2.png" alt="Rektor IICN" class="w-16 h-16 rounded object-cover border border-border-subtle shrink-0">
+          <div>
+            <span class="font-label text-label-md text-primary" data-design-text-token="label-md">Sambutan Rektor</span>
+            <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Prof. Dr. Ir. Hendrawan Wijaya</h2>
+            <p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Rektor IICN</p>
+          </div>
+        </div>
+        <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+          “Di IICN, setiap mahasiswa didorong membangun solusi nyata yang terukur—dari arsitektur perangkat lunak hingga sistem kota cerdas yang berdampak bagi masyarakat.”
+        </p>
+      </div>
+    </section>
+
+    <!-- Visi & Misi Ringkas -->
+    <section id="visi-misi-mobile" class="py-section-mobile px-page-margin-mobile bg-surface-slate border-y border-border-subtle flex flex-col gap-gutter-md">
+      <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">Visi &amp; Misi Ringkas</h2>
+      <article class="rounded-md border border-border-subtle bg-surface p-gutter-md flex flex-col gap-gutter-xs">
+        <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Visi Institusi</h3>
+        <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">
+          Menjadi institut informatika rujukan di Asia Tenggara pada 2035 dalam pengembangan talenta digital dan inovasi kota cerdas.
+        </p>
+      </article>
+      <article class="rounded-md border border-border-subtle bg-surface p-gutter-md flex flex-col gap-gutter-xs">
+        <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Misi Utama</h3>
+        <p class="font-body text-body-md text-text-secondary" data-design-text-token="body-md">
+          Pendidikan berbasis proyek nyata, riset terapan AI &amp; IoT untuk layanan publik, serta hilirisasi karya mahasiswa bersama industri.
+        </p>
+      </article>
+    </section>
+
+    <!-- Program Studi Unggulan -->
+    <section class="py-section-mobile px-page-margin-mobile bg-surface flex flex-col gap-gutter-md">
+      <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">Program Studi Unggulan</h2>
+      <article class="rounded-md border border-border-subtle bg-surface p-gutter-md flex flex-col gap-gutter-xs">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">S1 Informatika</h3>
+          <span class="rounded-full bg-cyan-soft px-2.5 py-0.5 font-label text-label-md text-on-cyan-soft" data-design-text-token="label-md">Unggul</span>
+        </div>
+        <p class="font-body text-body-sm text-text-secondary" data-design-text-token="body-sm">Rekayasa perangkat lunak, cloud, dan sistem kecerdasan buatan.</p>
+      </article>
+      <article class="rounded-md border border-border-subtle bg-surface p-gutter-md flex flex-col gap-gutter-xs">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">S1 Sistem Informasi Kota Cerdas</h3>
+          <span class="rounded-full bg-cyan-soft px-2.5 py-0.5 font-label text-label-md text-on-cyan-soft" data-design-text-token="label-md">Unggul</span>
+        </div>
+        <p class="font-body text-body-sm text-text-secondary" data-design-text-token="body-sm">Integrasi IoT, tata kelola e-government, dan layanan publik digital.</p>
+      </article>
+      <article class="rounded-md border border-border-subtle bg-surface p-gutter-md flex flex-col gap-gutter-xs">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">S1 Sains Data</h3>
+          <span class="rounded-full bg-primary-soft px-2.5 py-0.5 font-label text-label-md text-on-primary-soft" data-design-text-token="label-md">Baik Sekali</span>
+        </div>
+        <p class="font-body text-body-sm text-text-secondary" data-design-text-token="body-sm">Machine learning, big data engineering, dan analitik prediktif.</p>
+      </article>
+    </section>
+
+    <!-- Portofolio Proyek Mahasiswa -->
+    <section class="py-section-mobile px-page-margin-mobile bg-surface-slate border-y border-border-subtle flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">Portofolio Proyek</h2>
+        <a href="../portofolio-proyek/PortofolioProyek.html" class="font-label text-label-md text-primary" data-design-text-token="label-md">Semua</a>
+      </div>
+      <article class="rounded-md border border-border-subtle bg-surface overflow-hidden">
+        <img src="images/image_3.png" alt="Sistem Deteksi Banjir IoT" class="w-full aspect-video object-cover">
+        <div class="p-gutter-md flex flex-col gap-gutter-xs">
+          <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Sistem Deteksi Banjir IoT</h3>
+          <p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Raka Pratama • S1 Sistem Informasi Kota Cerdas</p>
+          <div class="flex flex-wrap gap-gutter-xs pt-1">
+            <span class="rounded-full bg-cyan-soft px-2.5 py-0.5 font-label text-label-md text-on-cyan-soft" data-design-text-token="label-md">IoT</span>
+            <span class="rounded-full bg-cyan-soft px-2.5 py-0.5 font-label text-label-md text-on-cyan-soft" data-design-text-token="label-md">Laravel</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Berita & Pengumuman -->
+    <section class="py-section-mobile px-page-margin-mobile bg-surface flex flex-col gap-gutter-md">
+      <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">Berita &amp; Pengumuman</h2>
+      <a href="../detail-berita/DetailBerita.html" class="rounded-md border border-border-subtle bg-surface p-gutter-md flex flex-col gap-gutter-xs">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="rounded-full bg-primary-soft px-2.5 py-0.5 font-label text-label-md text-on-primary-soft" data-design-text-token="label-md">Berita</span>
+          <span class="font-body text-body-sm text-text-muted tabular-nums" data-design-text-token="body-sm">18 Des 2026</span>
+        </div>
+        <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">IICN Resmikan Lab Komputasi AI &amp; Big Data</h3>
+      </a>
+      <a href="../detail-berita/DetailBerita.html" class="rounded-md border border-border-subtle bg-surface p-gutter-md flex flex-col gap-gutter-xs">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="rounded-full bg-warning-soft px-2.5 py-0.5 font-label text-label-md text-on-warning-soft" data-design-text-token="label-md">Pengumuman</span>
+          <span class="font-body text-body-sm text-text-muted tabular-nums" data-design-text-token="body-sm">20 Des 2026</span>
+        </div>
+        <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Jadwal Pengisian KRS Semester Genap 2026/2027</h3>
+      </a>
+    </section>
+
+    <!-- Fasilitas Kampus -->
+    <section class="py-section-mobile px-page-margin-mobile bg-surface-slate border-t border-border-subtle flex flex-col gap-gutter-md">
+      <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">Fasilitas Kampus</h2>
+      <div class="grid grid-cols-1 gap-gutter-sm">
+        <div class="rounded-md border border-border-subtle bg-surface p-gutter-md flex items-center gap-gutter-md">
+          <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">memory</span>
+          <div>
+            <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Lab AI &amp; Data</h3>
+            <p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Klaster GPU riset deep learning</p>
+          </div>
+        </div>
+        <div class="rounded-md border border-border-subtle bg-surface p-gutter-md flex items-center gap-gutter-md">
+          <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">cloud_done</span>
+          <div>
+            <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Lab Jaringan &amp; Cloud</h3>
+            <p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Simulasi Kubernetes &amp; keamanan siber</p>
+          </div>
+        </div>
+        <div class="rounded-md border border-border-subtle bg-surface p-gutter-md flex items-center gap-gutter-md">
+          <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">groups</span>
+          <div>
+            <h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Co-Working Space</h3>
+            <p class="font-body text-body-sm text-text-muted" data-design-text-token="body-sm">Ruang kolaborasi &amp; inkubasi tim</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-navy text-on-navy py-section-mobile px-page-margin-mobile flex flex-col gap-gutter-md">
+    <p class="font-headline text-title-md text-on-navy" data-design-text-token="title-md">Institut Informatika Cerdas Nusantara</p>
+    <p class="font-body text-body-sm text-border-strong" data-design-text-token="body-sm">Jl. Teknologi Raya No. 88, Bandung • info@iicn.ac.id</p>
+    <div>
+      <a href="../login-admin/LoginAdmin.html" class="inline-flex items-center justify-center gap-gutter-xs rounded bg-primary px-4 py-2 text-on-primary transition-colors duration-state-change hover:bg-primary-hover font-label text-label-md" data-design-text-token="label-md">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">admin_panel_settings</span>
+        <span>Login Admin</span>
+      </a>
+    </div>
+    <p class="font-body text-body-sm text-border-subtle pt-gutter-sm border-t border-navy-muted" data-design-text-token="body-sm">© 2026 IICN. Hak cipta dilindungi.</p>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('mobile-menu-toggle');
+      var drawer = document.getElementById('mobile-nav-drawer');
+      if (btn && drawer) {
+        btn.addEventListener('click', function () {
+          var isHidden = drawer.hasAttribute('hidden');
+          if (isHidden) {
+            drawer.removeAttribute('hidden');
+            btn.setAttribute('aria-expanded', 'true');
+          } else {
+            drawer.setAttribute('hidden', '');
+            btn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+      var infoBtn = document.getElementById('mobile-informasi-toggle');
+      var infoMenu = document.getElementById('mobile-informasi-menu');
+      if (infoBtn && infoMenu) {
+        infoBtn.addEventListener('click', function () {
+          var isHidden = infoMenu.hasAttribute('hidden');
+          if (isHidden) {
+            infoMenu.removeAttribute('hidden');
+            infoBtn.setAttribute('aria-expanded', 'true');
+          } else {
+            infoMenu.setAttribute('hidden', '');
+            infoBtn.setAttribute('aria-expanded', 'false');
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
